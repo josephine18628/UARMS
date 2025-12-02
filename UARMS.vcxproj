@@ -122,16 +122,44 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="Admin.cpp" />
+    <ClCompile Include="FacultyDashboard.cpp" />
+    <ClCompile Include="FacultyIntern.cpp" />
     <ClCompile Include="newfrmLogin.cpp" />
+    <ClCompile Include="StudentDashboard.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="Admin.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="FacultyDashboard.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="FacultyIntern.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
     <ClInclude Include="newfrmLogin.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="StudentDashboard.h">
       <FileType>CppForm</FileType>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
+    <EmbeddedResource Include="Admin.resx">
+      <DependentUpon>Admin.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FacultyDashboard.resx">
+      <DependentUpon>FacultyDashboard.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FacultyIntern.resx">
+      <DependentUpon>FacultyIntern.h</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="newfrmLogin.resx">
       <DependentUpon>newfrmLogin.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="StudentDashboard.resx">
+      <DependentUpon>StudentDashboard.h</DependentUpon>
     </EmbeddedResource>
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
